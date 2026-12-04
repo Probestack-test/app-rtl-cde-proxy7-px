@@ -1,0 +1,21 @@
+<APIProxy revision="2" name="proxy7">
+    <DisplayName></DisplayName>
+    <Description></Description>
+    <CreatedAt>1796391540044</CreatedAt>
+    <LastModifiedAt>1796391540044</LastModifiedAt>
+    <BasePaths>/proxy7/ts</BasePaths>
+    <Policies>
+        <Policy>AM-InitializeConfig</Policy>
+        <Policy>JS-AppConfig</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources>
+        <Resource>jsc://AppConfig.js</Resource>
+    </Resources>
+    <TargetEndpoints>
+        <TargetEndpoint>TargetEndpoint-1</TargetEndpoint>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>

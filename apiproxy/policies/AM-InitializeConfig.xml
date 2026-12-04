@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AssignMessage continueOnError="false" enabled="true" name="AM-InitializeConfig">
+  <DisplayName>AM-AM-InitializeConfig</DisplayName>
+  <AssignVariable>
+    <Name>name1</Name>
+    <Ref>ref1</Ref>
+  </AssignVariable>
+  <!-- <AssignVariable>
+    <Name>target.url</Name>
+    <Ref>backendURL</Ref>
+  </AssignVariable> -->
+  <AssignVariable>
+    <Name>name2</Name>
+    <Ref>ref2</Ref>
+  </AssignVariable>
+  <IgnoreUnresolvedVariables>true</IgnoreUnresolvedVariables>
+  <AssignTo createNew="false" transport="http" type="request"/>
+</AssignMessage>
